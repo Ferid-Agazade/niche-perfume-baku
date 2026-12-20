@@ -16,6 +16,7 @@ const N = {};
 
 // название, цвет жидкости, цвет света, цены [5 мл, 10 мл, флакон] в ₼, верх, сердце, база
 // цены ориентировочные, поменяйте на свои
+const images = JSON.parse(document.getElementById('perfume-images').textContent);
 const P = [
   ['Baccarat Rouge 540 Extrait', '#e9b44c', '#d4513d', [58, 105, 780], 'saf,jas', 'ar,amb', 'fir,ced'],
   ['Creed Aventus', '#9fc7b0', '#e0d27a', [42, 78, 560], 'ana,ber', 'bir,pat', 'mus,oak'],
@@ -44,7 +45,7 @@ function render() {
     <article class="card${i === cur ? ' on' : ''}">
       <button class="head" data-k="${i}" aria-expanded="${i === cur}"><i class="dot" style="--c:${p[1]}"></i><span class="nm">${p[0]}</span></button>
       <div class="pen" ${i === cur ? "" : "inert"}><div class="in"><div class="bx">
-        <img src="./assets/perfume-${i + 1}.png" alt="${p[0]}" loading="lazy">
+        <img src="${images[i]}" alt="${p[0]}" loading="lazy">
         <h4>${t.pyr}</h4>
         ${[4, 5, 6].map((j, r) => `<p><b>${t[['nt', 'nm', 'nb'][r]]}</b>${p[j].split(',').map(nn).join(', ')}</p>`).join('')}
         <h4>${t.vol}</h4>
@@ -106,7 +107,7 @@ const pictures = P.map((p,i)=>{
   img.alt = p[0];
   img.decoding = 'async';
   img.fetchPriority = i ? 'low' : 'high';
-  img.src = './assets/perfume-'+(i+1)+'.png';
+  img.src = images[i];
   $('#bottles').append(img);
   return img;
 });
