@@ -15,7 +15,7 @@ import subprocess
 
 ROOT = r"C:\Users\Fuad\Desktop\Coffeeshop landing"
 CRM_PATH = os.path.join(ROOT, "business_system", "crm_tracker.html")
-TELEGRAM_BOT_TOKEN = "9184664749:AAGSXL8qpzUCDPV54tiKohqsVkt-Y4k7nuQ"
+TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = "1646307627"
 
 

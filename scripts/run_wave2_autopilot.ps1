@@ -7,7 +7,7 @@ powercfg /change standby-timeout-ac 0 | Out-Null
 powercfg /change monitor-timeout-ac 30 | Out-Null
 
 function Send-Tg($msg) {
-    $bot = "9184664749:AAGSXL8qpzUCDPV54tiKohqsVkt-Y4k7nuQ"
+    $bot = $env:TELEGRAM_BOT_TOKEN
     if ($bot) {
         $bytes = [System.Text.Encoding]::UTF8.GetBytes("chat_id=1646307627&text=" + [System.Uri]::EscapeDataString($msg))
         try {

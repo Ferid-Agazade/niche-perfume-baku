@@ -1,5 +1,6 @@
 // RENANDO uses the recipient picker until the shop supplies its number.
-const WA = '';
+const images = JSON.parse(document.getElementById('perfume-images').textContent);
+const WA = '994500000000';
 const LI = { az: 0, ru: 1, en: 2 };
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 
@@ -16,7 +17,6 @@ const N = {};
 
 // название, цвет жидкости, цвет света, цены [5 мл, 10 мл, флакон] в ₼, верх, сердце, база
 // цены ориентировочные, поменяйте на свои
-const images = JSON.parse(document.getElementById('perfume-images').textContent);
 const P = [
   ['Baccarat Rouge 540 Extrait', '#e9b44c', '#d4513d', [58, 105, 780], 'saf,jas', 'ar,amb', 'fir,ced'],
   ['Creed Aventus', '#9fc7b0', '#e0d27a', [42, 78, 560], 'ana,ber', 'bir,pat', 'mus,oak'],
@@ -121,7 +121,7 @@ function selectBottle(k) {
     e.textContent=e.dataset.n.split(',').map(nn).join(', ');
   });
 }
-const canvas=$('#c'), ctx=canvas.getContext('2d');
+const canvas=$('#c'), ctx=goldDrops;
 let w,h,frame,last=0;
 const drops=[];
 function drop(burst=false){

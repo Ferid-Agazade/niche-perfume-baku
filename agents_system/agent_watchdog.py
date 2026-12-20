@@ -19,7 +19,7 @@ import psutil
 ROOT = r"C:\Users\Fuad\Desktop\Coffeeshop landing"
 PROXY_SCRIPT = os.path.join(ROOT, "scripts", "smart_shield_proxy.py")
 WATCHDOG_SCRIPT = os.path.join(ROOT, "agents_system", "agent_watchdog.py")
-TELEGRAM_BOT_TOKEN = "9184664749:AAGSXL8qpzUCDPV54tiKohqsVkt-Y4k7nuQ"
+TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = "1646307627"
 
 # Port configurations

@@ -13,7 +13,7 @@ import urllib.request
 import urllib.error
 
 ROOT = r"C:\Users\Fuad\Desktop\Coffeeshop landing"
-TELEGRAM_BOT_TOKEN = "9184664749:AAGSXL8qpzUCDPV54tiKohqsVkt-Y4k7nuQ"
+TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = "1646307627"
 
 
