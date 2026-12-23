@@ -1,4 +1,4 @@
-﻿name: Morning Briefing + Market Analysis + Video Generation
+name: Morning Briefing + Market Analysis + Video Generation
 
 on:
   schedule:
@@ -8,6 +8,9 @@ on:
 jobs:
   briefing:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -80,7 +83,7 @@ jobs:
                   data = json.dumps(payload).encode("utf-8") if payload else None
                   req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
               try:
-                  with urllib.request.urlopen(req, timeout=60) as resp:
+                  with urllib.request.urlopen(req, timeout=15) as resp:
                       return json.loads(resp.read().decode("utf-8"))
               except Exception as e:
                   print(f"Telegram {method} failed: {e}")
@@ -312,6 +315,23 @@ jobs:
           PYEOF
         continue-on-error: False
 
+      - name: Upload briefing logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: briefing-logs
+          path: |
+            output/
+            data/market_trends.json
+          if-no-files-found: ignore
+
+
+      - name: Commit and push briefing updates
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update morning briefing" && git push origin HEAD:master)
       - name: Success notification
         if: success()
         run: echo "✅ Daily pipeline completed successfully"
