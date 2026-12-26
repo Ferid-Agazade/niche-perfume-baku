@@ -95,3 +95,5 @@ header{background:linear-gradient(#061812,transparent)}
 
 header{pointer-events:none}header a,header button{pointer-events:auto}
 @media(max-width:760px){.cv:not(.dock){bottom:3dvh}.opened .cv:not(.dock){bottom:40dvh}}
+
+.fx{margin:1rem 0;color:var(--iv)}.fx select{margin-left:.5rem;padding:.4rem;background:#10251c;color:#f3eee0;border:1px solid #a78956;border-radius:6px}.fx p{font-size:.82rem;margin:.5rem 0 1rem}

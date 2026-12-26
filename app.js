@@ -1,5 +1,5 @@
 // RENANDO uses the recipient picker until the shop supplies its number.
-const WA = '99499887766';
+const WA = '994707191916';
 const LI = { az: 0, ru: 1, en: 2 };
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 
@@ -27,6 +27,31 @@ const P = [
 
 const S = {};
 let lang = 'ru', cur = -1;
+
+let currency = 'AZN', rates = null, rateDate = '', fxError = false;
+const FX = {
+  ru: {label:'Валюта', intro:'Выберите аромат и объём. Цены ориентировочные.', base:'Для заказа уточните цену в WhatsApp.', converted:'Пересчёт по курсу ExchangeRate-API на ', end:'. Для заказа цена указана в AZN.', error:'Не удалось загрузить курс. Показаны цены в AZN.', loading:'Загружаем курс…'},
+  az: {label:'Valyuta', intro:'Ətri və həcmi seçin. Qiymətlər təxminidir.', base:'Sifariş üçün qiyməti WhatsApp-da dəqiqləşdirin.', converted:'ExchangeRate-API məzənnəsi ilə hesablanıb: ', end:'. Sifariş qiyməti AZN ilə göstərilir.', error:'Məzənnə yüklənmədi. Qiymətlər AZN ilə göstərilir.', loading:'Məzənnə yüklənir…'},
+  en: {label:'Currency', intro:'Choose a scent and size. Prices are indicative.', base:'Confirm the price on WhatsApp.', converted:'Converted using ExchangeRate-API rates for ', end:'. The order price is in AZN.', error:'Rates could not be loaded. Prices are shown in AZN.', loading:'Loading rates…'}
+};
+const price = n => currency === 'AZN' ? `${n} ₼` : `${(n * rates[currency]).toFixed(2)} ${currency}`;
+const fxSelect = document.querySelector('#fx-select');
+fxSelect.addEventListener('change', async () => {
+  const chosen = fxSelect.value; fxError = false;
+  if (chosen !== 'AZN' && !rates) {
+    fxSelect.disabled = true; document.querySelector('#fx-status').textContent = FX[lang].loading;
+    try {
+      const response = await fetch('https://open.er-api.com/v6/latest/AZN', {signal: AbortSignal.timeout(8000)});
+      if (!response.ok) throw new Error('HTTP');
+      const data = await response.json();
+      if (data.result !== 'success' || !(data.rates.USD > 0) || !(data.rates.EUR > 0) || !data.time_last_update_utc) throw new Error('rates');
+      const date = new Date(data.time_last_update_utc); if (!Number.isFinite(date.getTime())) throw new Error('date'); rateDate = date.toISOString().slice(0, 10); rates = data.rates;
+    } catch (e) { fxError = true; }
+    finally { fxSelect.disabled = false; }
+  }
+  currency = fxError ? 'AZN' : chosen; fxSelect.value = currency; render();
+});
+
 try { lang = localStorage.lang || 'ru'; } catch (e) {}
 if (!Object.hasOwn(T, lang)) lang = 'ru';
 const vol = P.map(() => 0);
@@ -40,6 +65,10 @@ function render() {
   $$('[data-i]').forEach(e => e.textContent = t[e.dataset.i]);
   $$('[data-n]').forEach(e => e.textContent = e.dataset.n.split(',').map(nn).join(', '));
   $$('.lg button').forEach(b => b.classList.toggle('on', b.dataset.l === lang));
+  document.querySelectorAll('[data-i=ss]').forEach(e => e.textContent = FX[lang].intro);
+  document.querySelector('#fx-label').textContent = FX[lang].label;
+  fxSelect.setAttribute('aria-label', FX[lang].label);
+  document.querySelector('#fx-status').textContent = fxError ? FX[lang].error : currency === 'AZN' ? FX[lang].base : FX[lang].converted + rateDate + FX[lang].end;
   $('#grid').innerHTML = P.map((p, i) => `
     <article class="card${i === cur ? ' on' : ''}">
       <button class="head" data-k="${i}" aria-expanded="${i === cur}"><i class="dot" style="--c:${p[1]}"></i><span class="nm">${p[0]}</span></button>
@@ -48,7 +77,7 @@ function render() {
         <h4>${t.pyr}</h4>
         ${[4, 5, 6].map((j, r) => `<p><b>${t[['nt', 'nm', 'nb'][r]]}</b>${p[j].split(',').map(nn).join(', ')}</p>`).join('')}
         <h4>${t.vol}</h4>
-        <div class="vols">${[0, 1, 2].map(v => `<button class="v${vol[i] === v ? ' on' : ''}" data-k="${i}" data-v="${v}">${volLabel(i, v)}<b>${p[3][v]} ₼</b></button>`).join('')}</div>
+        <div class="vols">${[0, 1, 2].map(v => `<button class="v${vol[i] === v ? ' on' : ''}" data-k="${i}" data-v="${v}">${volLabel(i, v)}<b>${price(p[3][v])}</b></button>`).join('')}</div>
         <a class="ord" target="_blank" href="${wa(i)}" rel="noopener noreferrer">${t.ord}</a>
       </div></div></div>
     </article>`).join('');
@@ -123,9 +152,9 @@ function selectBottle(k) {
 const canvas=$('#c'), ctx=canvas.getContext('2d');
 let w,h,frame,last=0;
 const drops=[];
-const useFrames=(!motion.matches) && document.fonts.status !== 'loading' && window.Image && (() => { try { return new Image().src.indexOf('frames/frame_0001.webp') !== -1; } catch(e){ return true; } })();
+const useFrames=(!motion.matches) && document.fonts.status !== 'loading' && window.Image && (() => { try { return new Image().src.indexOf('assets/frames/frame_0001.webp') !== -1; } catch(e){ return true; } })();
 
-// Покадровый скролл: 60 кадров frames/frame_XXXX.webp (1280x720)
+// Покадровый скролл: 60 кадров assets/frames/frame_XXXX.webp (1280x720)
 const TOTAL_FRAMES=60;
 const frames=[];
 const frameReady=new Array(TOTAL_FRAMES).fill(false);
@@ -133,7 +162,7 @@ const frameReady=new Array(TOTAL_FRAMES).fill(false);
   for(let i=1;i<=TOTAL_FRAMES;i++){
     const im=new Image();
     im.decoding='async';
-    im.src='./frames/frame_'+String(i).padStart(4,'0')+'.webp';
+    im.src='./assets/frames/frame_'+String(i).padStart(4,'0')+'.webp';
     im.onload=()=>{frameReady[i-1]=true;};
     frames.push(im);
   }
