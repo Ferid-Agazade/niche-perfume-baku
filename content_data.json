@@ -1,0 +1,632 @@
+{
+  "site": "niche-perfume-baku",
+  "title": {
+    "az": "ÉMERAUDE PRIVÉ BAKU",
+    "ru": "ЭМЕРОД ПРИВЕ БАКУ",
+    "en": "ÉMERAUDE PRIVÉ BAKU"
+  },
+  "description": {
+    "az": "ÉMERAUDE PRIVÉ BAKU. Rəsmi səhifə. 5 ml rəspivdən başlayın. Qiymətlər AZN. WhatsApp-dəBuyurun.",
+    "ru": "ЭМЕРОД ПРИВЕ БАКУ. Распыв от 5 мл. Цены в AZN. Закажите в WhatsApp.",
+    "en": "ÉMERAUDE PRIVÉ BAKU. Try 5 ml samples. Prices in AZN. Order via WhatsApp."
+  },
+  "demo_prices": true,
+  "currency": "AZN",
+  "whatsapp_number": "994707191916",
+  "catalog": [
+    {
+      "id": 1,
+      "name": {
+        "az": "Caspian Oud",
+        "ru": "Caspian Oud",
+        "en": "Caspian Oud"
+      },
+      "notes": {
+        "az": "Zəfəran, Bergamot, Ud, Gül, Sidr, Kəhrəba",
+        "ru": "Шафран, Бергамот, Уд, Роза, Кедр, Янтарь",
+        "en": "Saffron, Bergamot, Oud, Rose, Cedar, Amber"
+      },
+      "price": {
+        "5ml": 46,
+        "10ml": 85,
+        "flakon": 610
+      },
+      "image": "assets/bottles/bottle_01.webp"
+    },
+    {
+      "id": 2,
+      "name": {
+        "az": "Absheron Fig",
+        "ru": "Absheron Fig",
+        "en": "Absheron Fig"
+      },
+      "notes": {
+        "az": "Əncir, Bergamot, Yasəmən, Əncir, Sandal ağacı, Müşk",
+        "ru": "Инжир, Бергамот, Жасмин, Инжир, Сандал, Мускус",
+        "en": "Fig, Bergamot, Jasmine, Fig, Sandalwood, Musk"
+      },
+      "price": {
+        "5ml": 42,
+        "10ml": 78,
+        "flakon": 560
+      },
+      "image": "assets/bottles/bottle_02.webp"
+    },
+    {
+      "id": 3,
+      "name": {
+        "az": "Amouage Interlude Man",
+        "ru": "Amouage Interlude Man",
+        "en": "Amouage Interlude Man"
+      },
+      "notes": {
+        "az": "Bergamot, Oreqano, Ladan, Kəhrəba, Dəri, Paçuli",
+        "ru": "Бергамот, Орегано, Ладан, Янтарь, Кожа, Пачули",
+        "en": "Bergamot, Oregano, Frankincense, Amber, Leather, Patchouli"
+      },
+      "price": {
+        "5ml": 46,
+        "10ml": 85,
+        "flakon": 610
+      },
+      "image": "assets/bottles/bottle_03.webp"
+    },
+    {
+      "id": 4,
+      "name": {
+        "az": "Baku Rose",
+        "ru": "Baku Rose",
+        "en": "Baku Rose"
+      },
+      "notes": {
+        "az": "Çəhrayı bibər, Bergamot, Gül, Pion, Müşk, Boz ənbər",
+        "ru": "Розовый перец, Бергамот, Роза, Пион, Мускус, Серая амбра",
+        "en": "Pink pepper, Bergamot, Rose, Peony, Musk, Grey ambergris"
+      },
+      "price": {
+        "5ml": 64,
+        "10ml": 118,
+        "flakon": 890
+      },
+      "image": "assets/bottles/bottle_04.webp"
+    },
+    {
+      "id": 5,
+      "name": {
+        "az": "Old City Woods",
+        "ru": "Old City Woods",
+        "en": "Old City Woods"
+      },
+      "notes": {
+        "az": "Bergamot, Çəhrayı bibər, Sidr, Ladan, Ud, Paçuli",
+        "ru": "Бергамот, Розовый перец, Кедр, Ладан, Уд, Пачули",
+        "en": "Bergamot, Pink pepper, Cedar, Frankincense, Oud, Patchouli"
+      },
+      "price": {
+        "5ml": 38,
+        "10ml": 70,
+        "flakon": 470
+      },
+      "image": "assets/bottles/bottle_05.webp"
+    },
+    {
+      "id": 6,
+      "name": {
+        "az": "Baccarat Rouge 540 Extrait",
+        "ru": "Baccarat Rouge 540 Extrait",
+        "en": "Baccarat Rouge 540 Extrait"
+      },
+      "notes": {
+        "az": "Zəfəran, Yasəmən, Kəhrəba, Boz ənbər, Küknar qatranı, Sidr",
+        "ru": "Шафран, Жасмин, Янтарь, Серая амбра, Пихтовая смола, Кедр",
+        "en": "Saffron, Jasmine, Amber, Grey ambergris, Fir resin, Cedar"
+      },
+      "price": {
+        "5ml": 58,
+        "10ml": 105,
+        "flakon": 780
+      },
+      "image": "assets/bottles/bottle_06.webp"
+    },
+    {
+      "id": 7,
+      "name": {
+        "az": "Byredo Blanche",
+        "ru": "Byredo Blanche",
+        "en": "Byredo Blanche"
+      },
+      "notes": {
+        "az": "Aldehidlər, Çəhrayı bibər, Pion, Gül, Müşk, Sandal ağacı",
+        "ru": "Альдегиды, Розовый перец, Пион, Роза, Мускус, Сандал",
+        "en": "Aldehydes, Pink pepper, Peony, Rose, Musk, Sandalwood"
+      },
+      "price": {
+        "5ml": 36,
+        "10ml": 66,
+        "flakon": 430
+      },
+      "image": "assets/bottles/bottle_07.webp"
+    },
+    {
+      "id": 8,
+      "name": {
+        "az": "Forest Mist",
+        "ru": "Forest Mist",
+        "en": "Forest Mist"
+      },
+      "notes": {
+        "az": "Küknar qatranı, Bergamot, Sidr, Palıd yosunu, Paçuli, Müşk",
+        "ru": "Пихтовая смола, Бергамот, Кедр, Дубовый мох, Пачули, Мускус",
+        "en": "Fir resin, Bergamot, Cedar, Oakmoss, Patchouli, Musk"
+      },
+      "price": {
+        "5ml": 42,
+        "10ml": 78,
+        "flakon": 560
+      },
+      "image": "assets/bottles/bottle_08.webp"
+    },
+    {
+      "id": 9,
+      "name": {
+        "az": "Tom Ford Lost Cherry",
+        "ru": "Tom Ford Lost Cherry",
+        "en": "Tom Ford Lost Cherry"
+      },
+      "notes": {
+        "az": "Qara gilas, Acı badam, Gül, Yasəmən, Tonka, Sandal ağacı",
+        "ru": "Чёрная вишня, Горький миндаль, Роза, Жасмин, Тонка, Сандал",
+        "en": "Black cherry, Bitter almond, Rose, Jasmine, Tonka bean, Sandalwood"
+      },
+      "price": {
+        "5ml": 64,
+        "10ml": 118,
+        "flakon": 890
+      },
+      "image": "assets/bottles/bottle_09.webp"
+    },
+    {
+      "id": 10,
+      "name": {
+        "az": "Iris Nocturne",
+        "ru": "Iris Nocturne",
+        "en": "Iris Nocturne"
+      },
+      "notes": {
+        "az": "Bənövşə, Bergamot, Süsən, Yasəmən, Sandal ağacı, Müşk",
+        "ru": "Фиалка, Бергамот, Ирис, Жасмин, Сандал, Мускус",
+        "en": "Violet, Bergamot, Iris, Jasmine, Sandalwood, Musk"
+      },
+      "price": {
+        "5ml": 36,
+        "10ml": 66,
+        "flakon": 430
+      },
+      "image": "assets/bottles/bottle_10.webp"
+    },
+    {
+      "id": 11,
+      "name": {
+        "az": "Vanille Dorée",
+        "ru": "Vanille Dorée",
+        "en": "Vanille Dorée"
+      },
+      "notes": {
+        "az": "Acı badam, Bergamot, Vanil, Yasəmən, Tonka, Sandal ağacı",
+        "ru": "Горький миндаль, Бергамот, Ваниль, Жасмин, Тонка, Сандал",
+        "en": "Bitter almond, Bergamot, Vanilla, Jasmine, Tonka bean, Sandalwood"
+      },
+      "price": {
+        "5ml": 64,
+        "10ml": 118,
+        "flakon": 890
+      },
+      "image": "assets/bottles/bottle_11.webp"
+    },
+    {
+      "id": 12,
+      "name": {
+        "az": "Creed Aventus",
+        "ru": "Creed Aventus",
+        "en": "Creed Aventus"
+      },
+      "notes": {
+        "az": "Ananas, Bergamot, Tozağacı, Paçuli, Müşk, Palıd yosunu",
+        "ru": "Ананас, Бергамот, Берёза, Пачули, Мускус, Дубовый мох",
+        "en": "Pineapple, Bergamot, Birch, Patchouli, Musk, Oakmoss"
+      },
+      "price": {
+        "5ml": 42,
+        "10ml": 78,
+        "flakon": 560
+      },
+      "image": "assets/bottles/bottle_12.webp"
+    },
+    {
+      "id": 13,
+      "name": {
+        "az": "Parfums de Marly Layton",
+        "ru": "Parfums de Marly Layton",
+        "en": "Parfums de Marly Layton"
+      },
+      "notes": {
+        "az": "Alma, Lavanda, Pelarqoniya, Bənövşə, Vanil, Sandal ağacı",
+        "ru": "Яблоко, Лаванда, Герань, Фиалка, Ваниль, Сандал",
+        "en": "Apple, Lavender, Geranium, Violet, Vanilla, Sandalwood"
+      },
+      "price": {
+        "5ml": 38,
+        "10ml": 70,
+        "flakon": 470
+      },
+      "image": "assets/bottles/bottle_13.webp"
+    },
+    {
+      "id": 14,
+      "name": {
+        "az": "Black Incense",
+        "ru": "Black Incense",
+        "en": "Black Incense"
+      },
+      "notes": {
+        "az": "Çəhrayı bibər, Oreqano, Ladan, Kəhrəba, Dəri, Sidr",
+        "ru": "Розовый перец, Орегано, Ладан, Янтарь, Кожа, Кедр",
+        "en": "Pink pepper, Oregano, Frankincense, Amber, Leather, Cedar"
+      },
+      "price": {
+        "5ml": 46,
+        "10ml": 85,
+        "flakon": 610
+      },
+      "image": "assets/bottles/bottle_14.webp"
+    },
+    {
+      "id": 15,
+      "name": {
+        "az": "Nar Garden",
+        "ru": "Nar Garden",
+        "en": "Nar Garden"
+      },
+      "notes": {
+        "az": "Nar, Bergamot, Gül, Yasəmən, Boz ənbər, Müşk",
+        "ru": "Гранат, Бергамот, Роза, Жасмин, Серая амбра, Мускус",
+        "en": "Pomegranate, Bergamot, Rose, Jasmine, Grey ambergris, Musk"
+      },
+      "price": {
+        "5ml": 58,
+        "10ml": 105,
+        "flakon": 780
+      },
+      "image": "assets/bottles/bottle_15.webp"
+    },
+    {
+      "id": 16,
+      "name": {
+        "az": "Peony Silk",
+        "ru": "Peony Silk",
+        "en": "Peony Silk"
+      },
+      "notes": {
+        "az": "Bergamot, Çəhrayı bibər, Pion, Gül, Sandal ağacı, Müşk",
+        "ru": "Бергамот, Розовый перец, Пион, Роза, Сандал, Мускус",
+        "en": "Bergamot, Pink pepper, Peony, Rose, Sandalwood, Musk"
+      },
+      "price": {
+        "5ml": 36,
+        "10ml": 66,
+        "flakon": 430
+      },
+      "image": "assets/bottles/bottle_16.webp"
+    },
+    {
+      "id": 17,
+      "name": {
+        "az": "Lime Tea",
+        "ru": "Lime Tea",
+        "en": "Lime Tea"
+      },
+      "notes": {
+        "az": "Laym, Bergamot, Yaşıl çay, Yasəmən, Müşk, Sidr",
+        "ru": "Лайм, Бергамот, Зелёный чай, Жасмин, Мускус, Кедр",
+        "en": "Lime, Bergamot, Green tea, Jasmine, Musk, Cedar"
+      },
+      "price": {
+        "5ml": 42,
+        "10ml": 78,
+        "flakon": 560
+      },
+      "image": "assets/bottles/bottle_17.webp"
+    },
+    {
+      "id": 18,
+      "name": {
+        "az": "Amber Dusk",
+        "ru": "Amber Dusk",
+        "en": "Amber Dusk"
+      },
+      "notes": {
+        "az": "Zəfəran, Acı badam, Kəhrəba, Vanil, Tonka, Sandal ağacı",
+        "ru": "Шафран, Горький миндаль, Янтарь, Ваниль, Тонка, Сандал",
+        "en": "Saffron, Bitter almond, Amber, Vanilla, Tonka bean, Sandalwood"
+      },
+      "price": {
+        "5ml": 38,
+        "10ml": 70,
+        "flakon": 470
+      },
+      "image": "assets/bottles/bottle_18.webp"
+    }
+  ],
+  "wa_links": [
+    {
+      "item": 1,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Caspian%20Oud%2C%205ml%2C%2046%20AZN"
+    },
+    {
+      "item": 1,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Caspian%20Oud%2C%2010ml%2C%2085%20AZN"
+    },
+    {
+      "item": 1,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Caspian%20Oud%2C%20flakon%2C%20610%20AZN"
+    },
+    {
+      "item": 2,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Absheron%20Fig%2C%205ml%2C%2042%20AZN"
+    },
+    {
+      "item": 2,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Absheron%20Fig%2C%2010ml%2C%2078%20AZN"
+    },
+    {
+      "item": 2,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Absheron%20Fig%2C%20flakon%2C%20560%20AZN"
+    },
+    {
+      "item": 3,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Amouage%20Interlude%20Man%2C%205ml%2C%2046%20AZN"
+    },
+    {
+      "item": 3,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Amouage%20Interlude%20Man%2C%2010ml%2C%2085%20AZN"
+    },
+    {
+      "item": 3,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Amouage%20Interlude%20Man%2C%20flakon%2C%20610%20AZN"
+    },
+    {
+      "item": 4,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Baku%20Rose%2C%205ml%2C%2064%20AZN"
+    },
+    {
+      "item": 4,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Baku%20Rose%2C%2010ml%2C%20118%20AZN"
+    },
+    {
+      "item": 4,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Baku%20Rose%2C%20flakon%2C%20890%20AZN"
+    },
+    {
+      "item": 5,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Old%20City%20Woods%2C%205ml%2C%2038%20AZN"
+    },
+    {
+      "item": 5,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Old%20City%20Woods%2C%2010ml%2C%2070%20AZN"
+    },
+    {
+      "item": 5,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Old%20City%20Woods%2C%20flakon%2C%20470%20AZN"
+    },
+    {
+      "item": 6,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Baccarat%20Rouge%20540%20Extrait%2C%205ml%2C%2058%20AZN"
+    },
+    {
+      "item": 6,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Baccarat%20Rouge%20540%20Extrait%2C%2010ml%2C%20105%20AZN"
+    },
+    {
+      "item": 6,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Baccarat%20Rouge%20540%20Extrait%2C%20flakon%2C%20780%20AZN"
+    },
+    {
+      "item": 7,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Byredo%20Blanche%2C%205ml%2C%2036%20AZN"
+    },
+    {
+      "item": 7,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Byredo%20Blanche%2C%2010ml%2C%2066%20AZN"
+    },
+    {
+      "item": 7,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Byredo%20Blanche%2C%20flakon%2C%20430%20AZN"
+    },
+    {
+      "item": 8,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Forest%20Mist%2C%205ml%2C%2042%20AZN"
+    },
+    {
+      "item": 8,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Forest%20Mist%2C%2010ml%2C%2078%20AZN"
+    },
+    {
+      "item": 8,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Forest%20Mist%2C%20flakon%2C%20560%20AZN"
+    },
+    {
+      "item": 9,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Tom%20Ford%20Lost%20Cherry%2C%205ml%2C%2064%20AZN"
+    },
+    {
+      "item": 9,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Tom%20Ford%20Lost%20Cherry%2C%2010ml%2C%20118%20AZN"
+    },
+    {
+      "item": 9,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Tom%20Ford%20Lost%20Cherry%2C%20flakon%2C%20890%20AZN"
+    },
+    {
+      "item": 10,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Iris%20Nocturne%2C%205ml%2C%2036%20AZN"
+    },
+    {
+      "item": 10,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Iris%20Nocturne%2C%2010ml%2C%2066%20AZN"
+    },
+    {
+      "item": 10,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Iris%20Nocturne%2C%20flakon%2C%20430%20AZN"
+    },
+    {
+      "item": 11,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Vanille%20Dor%C3%A9e%2C%205ml%2C%2064%20AZN"
+    },
+    {
+      "item": 11,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Vanille%20Dor%C3%A9e%2C%2010ml%2C%20118%20AZN"
+    },
+    {
+      "item": 11,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Vanille%20Dor%C3%A9e%2C%20flakon%2C%20890%20AZN"
+    },
+    {
+      "item": 12,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Creed%20Aventus%2C%205ml%2C%2042%20AZN"
+    },
+    {
+      "item": 12,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Creed%20Aventus%2C%2010ml%2C%2078%20AZN"
+    },
+    {
+      "item": 12,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Creed%20Aventus%2C%20flakon%2C%20560%20AZN"
+    },
+    {
+      "item": 13,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Parfums%20de%20Marly%20Layton%2C%205ml%2C%2038%20AZN"
+    },
+    {
+      "item": 13,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Parfums%20de%20Marly%20Layton%2C%2010ml%2C%2070%20AZN"
+    },
+    {
+      "item": 13,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Parfums%20de%20Marly%20Layton%2C%20flakon%2C%20470%20AZN"
+    },
+    {
+      "item": 14,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Black%20Incense%2C%205ml%2C%2046%20AZN"
+    },
+    {
+      "item": 14,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Black%20Incense%2C%2010ml%2C%2085%20AZN"
+    },
+    {
+      "item": 14,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Black%20Incense%2C%20flakon%2C%20610%20AZN"
+    },
+    {
+      "item": 15,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Nar%20Garden%2C%205ml%2C%2058%20AZN"
+    },
+    {
+      "item": 15,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Nar%20Garden%2C%2010ml%2C%20105%20AZN"
+    },
+    {
+      "item": 15,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Nar%20Garden%2C%20flakon%2C%20780%20AZN"
+    },
+    {
+      "item": 16,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Peony%20Silk%2C%205ml%2C%2036%20AZN"
+    },
+    {
+      "item": 16,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Peony%20Silk%2C%2010ml%2C%2066%20AZN"
+    },
+    {
+      "item": 16,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Peony%20Silk%2C%20flakon%2C%20430%20AZN"
+    },
+    {
+      "item": 17,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Lime%20Tea%2C%205ml%2C%2042%20AZN"
+    },
+    {
+      "item": 17,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Lime%20Tea%2C%2010ml%2C%2078%20AZN"
+    },
+    {
+      "item": 17,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Lime%20Tea%2C%20flakon%2C%20560%20AZN"
+    },
+    {
+      "item": 18,
+      "volume": "5ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Amber%20Dusk%2C%205ml%2C%2038%20AZN"
+    },
+    {
+      "item": 18,
+      "volume": "10ml",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Amber%20Dusk%2C%2010ml%2C%2070%20AZN"
+    },
+    {
+      "item": 18,
+      "volume": "flakon",
+      "url": "https://wa.me/994707191916?text=Salam%21%20Amber%20Dusk%2C%20flakon%2C%20470%20AZN"
+    }
+  ]
+}
